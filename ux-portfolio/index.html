@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Web Design Intern Portfolio</title>
+<meta name="description" content="Responsive web design and UX case study by Your Name.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#">Your Name</a>
+  <nav aria-label="Main">
+    <a href="#case">Case study</a>
+    <a href="#process">Process</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" aria-pressed="false">Dark mode</button>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <h1>I design interfaces people understand on the first try.</h1>
+    <p>Web design intern at Zidio Development. I turn wireframes into responsive frontends, guided by user research and usability testing.</p>
+    <a class="btn" href="#case">See the navigation redesign</a>
+  </section>
+
+  <section id="case" class="block">
+    <h2>Case study: making navigation clearer</h2>
+    <p class="lead">Users could not find key pages in a crowded menu. I redesigned it and tested both versions. Switch between them below.</p>
+
+    <div class="demo">
+      <div class="tabs" role="tablist" aria-label="Design version">
+        <button role="tab" id="t-before" aria-selected="true" aria-controls="panel">Before</button>
+        <button role="tab" id="t-after" aria-selected="false" aria-controls="panel">After</button>
+      </div>
+      <div id="panel" role="tabpanel" class="mock before" aria-live="polite">
+        <ul class="mock-nav" id="mockNav"></ul>
+        <div class="mock-body"><span></span><span></span><span></span></div>
+      </div>
+      <p id="note" class="note"></p>
+    </div>
+
+    <dl class="stats">
+      <div><dt>Menu items</dt><dd id="s1">14</dd></div>
+      <div><dt>Avg. time to find pricing</dt><dd id="s2">38 s</dd></div>
+      <div><dt>Task success (5 testers)</dt><dd id="s3">2 of 5</dd></div>
+    </dl>
+    <p class="fine">Sample figures for this demo. Replace them with your own test results.</p>
+  </section>
+
+  <section id="process" class="block">
+    <h2>How I worked</h2>
+    <ol class="steps">
+      <li><h3>Research</h3><p>Interviewed 5 users and listed their top tasks.</p></li>
+      <li><h3>Wireframe</h3><p>Sketched low-fidelity layouts to compare menu structures.</p></li>
+      <li><h3>Prototype</h3><p>Built a clickable version in Figma and shared it with the team.</p></li>
+      <li><h3>Test and iterate</h3><p>Watched users complete tasks, then fixed labels and grouping.</p></li>
+    </ol>
+    <div class="wire" aria-label="Wireframe sketch of the new layout">
+      <div class="w-head"></div>
+      <div class="w-row"><div></div><div></div><div></div></div>
+      <div class="w-foot"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="block">
+    <h2>Experience</h2>
+    <article class="job">
+      <h3>Web Design Intern, Zidio Development</h3>
+      <p class="when">2025 to present</p>
+      <ul>
+        <li>Designed responsive web interfaces for frontend projects.</li>
+        <li>Created wireframes and prototypes to show interface ideas before development.</li>
+        <li>Applied UX research principles to understand user needs and shape design decisions.</li>
+        <li>Used usability-focused practices to improve interface clarity and navigation.</li>
+        <li>Worked with the team on frontend requirements and design iterations.</li>
+      </ul>
+      <p><strong>Impact:</strong> Improved interface clarity across frontend projects through usability-focused design.</p>
+    </article>
+    <p class="skills">HTML, CSS, JavaScript, Figma, wireframing, prototyping, responsive design, accessibility basics</p>
+  </section>
+
+  <section id="contact" class="block">
+    <h2>Contact</h2>
+    <form id="form" novalidate>
+      <label for="name">Name</label>
+      <input id="name" required autocomplete="name">
+      <small class="err" id="e-name"></small>
+      <label for="email">Email</label>
+      <input id="email" type="email" required autocomplete="email">
+      <small class="err" id="e-email"></small>
+      <label for="msg">Message</label>
+      <textarea id="msg" rows="4" required></textarea>
+      <small class="err" id="e-msg"></small>
+      <button class="btn" type="submit">Send message</button>
+      <p id="ok" class="ok" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer>Built with plain HTML, CSS and JavaScript.</footer>
+<script src="script.js"></script>
+</body>
+</html>
