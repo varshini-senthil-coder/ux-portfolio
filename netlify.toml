@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML, CSS and JavaScript: there is no build command and nothing to install.
+# The site's files are in the ux-portfolio folder, not at the repository root.
+[build]
+  publish = "ux-portfolio"
